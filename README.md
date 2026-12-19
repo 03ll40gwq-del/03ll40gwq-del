@@ -1,37 +1,36 @@
 # Hi, I'm 03ll40gwq-del
 
-> 智能制造工程专业学生 · 记录学习、复现项目、沉淀作品
+> 智能制造工程专业 · 电气自动化 / PLC 控制方向
 
 ## 关于我
 
 - 专业：智能制造工程（学校：`待填写`，年级：`待填写`）
-- 方向兴趣：机器视觉与工业质检 / 设备故障诊断与预测性维护 / 工业软件与工业互联网
-- 目前正在学：Python、Git/GitHub、机器学习基础、OpenCV
+- 方向：**电气自动化与 PLC 控制**（在学、在做）
 - 邮箱：`待填写`
+
+## 我的技术栈
+
+| 领域 | 工具 / 内容 | 状态 |
+| --- | --- | --- |
+| PLC 编程 | 西门子 **TIA Portal V15**（S7-1200/1500，梯形图 / SCL 基础） | 课程与实训在用 |
+| PLC 编程 | 三菱 **GX Works**（FX 系列梯形图） | 课程与实训在用 |
+| 电气设计 | **EPLAN**（电气原理图、I/O 分配、BOM） | 在学 |
+| 机械设计 | **SolidWorks**（三维建模、装配、工程图） | 课程在用 |
+| 上位机 / 通信 | Python 基础、S7 / Modbus / OPC UA 通信（初学拓展） | 入门 |
 
 ## 正在做的事
 
-- 按 [intelligent-manufacturing-notes](https://github.com/03ll40gwq-del/intelligent-manufacturing-notes) 的路线图系统学习，并持续更新笔记与项目
-- 目标：跑通「读懂 -> 复现 -> 改进」至少 3 个智能制造相关小项目
-
-## 技能（持续更新中）
-
-| 类别 | 内容 |
-| --- | --- |
-| 编程 | Python（学习中）、C/C++（课程） |
-| 工具 | Git / GitHub、Markdown、Jupyter Notebook |
-| 专业相关 | 工程制图、机械设计基础、自动控制（按实际课程调整） |
+- 系统整理 PLC 课程设计、电气图纸与实训项目，沉淀到 [intelligent-manufacturing-notes](https://github.com/03ll40gwq-del/intelligent-manufacturing-notes)
+- 学习用 Python 做 PLC 上位机监控（S7 通信、Modbus、OPC UA）
+- 目标：把「会画图、会编程、会调试、能通信」做成一套能展示的作品
 
 ## 仓库导航
 
-- [intelligent-manufacturing-notes](https://github.com/03ll40gwq-del/intelligent-manufacturing-notes)：学习路线、课程笔记、项目复现记录
+- [intelligent-manufacturing-notes](https://github.com/03ll40gwq-del/intelligent-manufacturing-notes)：PLC/电气自动化学习路线、工具资源、项目记录
 
 ## 联系方式
 
 - GitHub：[@03ll40gwq-del](https://github.com/03ll40gwq-del)
 - Email：`待填写`
 
-<!--
-使用方法：把上面三处「待填写」替换成你的真实信息（学校/年级、邮箱、课程），
-然后提交推送即可。这段注释可以保留，也欢迎删除。
--->
+<!-- 使用方法：把 3 处「待填写」换成真实信息后 commit 推送即可 -->
